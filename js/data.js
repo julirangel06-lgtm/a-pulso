@@ -65,7 +65,7 @@ window.SITE = {
     cartilla: {
       portada: foto("img/portada-cartilla", 900, 1350, { alt: "Portada del libro A PULSO: el título en letra rotulada sobre una pared blanca con una hoja de palma" }),
       /* Flipbook para leer en línea (no se descarga) */
-      flipbook: "https://heyzine.com/flip-book/86956347db.html#page/1",
+      flipbook: "https://heyzine.com/flip-book/7dd5cf0c2e.html",
       detalle: "83 páginas · Lectura en línea",
       /* El botón para leer se habilita solo en esta fecha (hora de Colombia, UTC-5).
          Deja "" para que esté disponible desde ya. */
